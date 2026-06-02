@@ -2,13 +2,18 @@
 
 A simple PHP backend API for managing expenses.
 
-## Features
-- GET endpoint
-- POST endpoint
+## Features :
+- GET endpoint to view expenses
+- POST endpoint to add expenses
 - Input validation
 - JSON responses
 
-## Screenshots
+## Technology :
+- PHP
+- JSON
+- Postman
+  
+## Screenshots :
 ### GET Request
 ![GET Request](screenshots/get-request.png)
 ### POST Request
